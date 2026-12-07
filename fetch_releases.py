@@ -7,8 +7,8 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 COUNTRY = "DE"
-DAYS_BACK = 8
-SLEEP_SEC = 3.2  # Hält das Apple-Limit (~20 Anfragen/Min.) sicher ein
+DAYS_BACK = 10
+SLEEP_SEC = 3.2
 IGNORED_HEADERS = {"artist name", "künstler", "künstlername", "artist", "name"}
 
 def api_get(url: str) -> dict | None:
@@ -62,7 +62,7 @@ def main():
         if not artist_id:
             continue
 
-        url = f"https://itunes.apple.com/lookup?id={artist_id}&entity=song&sort=recent&limit=15&country={COUNTRY}"
+        url = f"https://itunes.apple.com/lookup?id={artist_id}&entity=song&sort=recent&limit=100&country={COUNTRY}"
         data = api_get(url)
         time.sleep(SLEEP_SEC)
         if not data:
