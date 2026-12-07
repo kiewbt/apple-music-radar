@@ -1,4 +1,3 @@
-Track name
 Larry June
 Wande Coal
 Latto
@@ -102,7 +101,7 @@ Earl Sweatshirt
 Ken Carson
 Fireboy DML
 Burna Boy
-Tyler,  The Creator
+Tyler, The Creator
 Young Thug
 Joey Bada$$
 Elias
