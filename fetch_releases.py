@@ -25,8 +25,8 @@ def load_artists(path: str) -> list[str]:
     p = Path(path)
     if not p.exists():
         return []
-    lines = [line.strip().strip('"') for line in p.read_text(encoding="utf-8").splitlines()]
-    return [line for line in lines if line and line.lower() not in IGNORED_HEADERS]
+    lines = [line.strip().strip('"') for line in p.read_text(encoding="utf-8-sig").splitlines()]
+    return list(dict.fromkeys([line for line in lines if line and line.lower() not in IGNORED_HEADERS]))
 
 def load_json(path: str, default):
     p = Path(path)
