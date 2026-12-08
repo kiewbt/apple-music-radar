@@ -1,388 +1,248 @@
 {
-  "updated_at": "2026-12-07T20:11:58.397376+00:00",
+  "updated_at": "2026-12-08T11:19:06.236918+00:00",
+  "debug": {
+    "artists_loaded": 129,
+    "broken_names_with_question_mark": [],
+    "api_errors": 0,
+    "last_error": null,
+    "matched_artists": {
+      "Larry June": "Larry June (Hip-Hop/Rap, ID 675391681)",
+      "Wande Coal": "Wande Coal (Afrobeats, ID 286906403)",
+      "Latto": "Latto (Hip-Hop/Rap, ID 419799506)",
+      "Cochise": "Cochise (Hip-Hop/Rap, ID 163302681)",
+      "Almighty Jay": "Almighty Jay (Hip-Hop/Rap, ID 1315497822)",
+      "J. Cole": "J. Cole (Hip-Hop/Rap, ID 73705833)",
+      "V.I.C": "V.I.C (Hip-Hop/Rap, ID 1512343129)",
+      "RG CXRLOS": "RG CXRLOS (R&B/Soul, ID 1627517347)",
+      "Ronshach": "Ronshach (Hip-Hop/Rap, ID 1662159814)",
+      "Annabelle Dinda": "Annabelle Dinda (Alternative Folk-Musik, ID 1156542943)",
+      "svn4vr": "svn4vr (Singer-Songwriter:innen, ID 1752208106)",
+      "JAAS": "Jaas (R&B/Soul, ID 1240231079)",
+      "Eli G": "Eli G (Hip-Hop/Rap, ID 1617541183)",
+      "Sol ChYld": "Sol ChYld (Hip-Hop/Rap, ID 1421267959)",
+      "Tom Misch": "Tom Misch (Alternative, ID 893237941)",
+      "Liim": "Liim (Hip-Hop/Rap, ID 1606532881)",
+      "Homixide Gang": "Homixide Gang (Hip-Hop/Rap, ID 1565025798)",
+      "Freddie Gibbs": "Freddie Gibbs (Hip-Hop/Rap, ID 302166615)",
+      "PaulK": "PaulK (Hip-Hop/Rap, ID 1689012716)",
+      "SahBabii": "SahBabii (Hip-Hop/Rap, ID 1024252053)",
+      "J2un": "J2un (Hip-Hop/Rap, ID 1816612356)",
+      "Victony": "Victony (Weltweit, ID 1456464026)",
+      "Double00": "Double00 (Hip-Hop/Rap, ID 1582046970)",
+      "SWAVAY": "SWAVAY (Hip-Hop/Rap, ID 429321793)",
+      "okazy": "okazy (Hip-Hop/Rap, ID 1780406004)",
+      "dalawcooper": "dalawcooper (Soundtracks, ID 1824017693)",
+      "Odeal": "Odeal (R&B/Soul, ID 1221904128)",
+      "GIVEON": "GIVĒON (R&B/Soul, ID 1070668868)",
+      "GIMS": "GIMS (Hip-Hop/Rap, ID 458659054)",
+      "Bouss": "Bouss (Hip-Hop/Rap, ID 347191506)",
+      "Dee Mula": "Dee Mula (Hip-Hop/Rap, ID 1330325377)",
+      "YKB": "YKB (Weltweit, ID 1550998072)",
+      "Gabzy": "Gabzy (Weltweit, ID 1070694648)",
+      "Shaboozey": "Shaboozey (Country, ID 914125510)",
+      "Standly": "Standly (Latin Urban, ID 1482086247)",
+      "Saam Sultan": "Saam Sultan (Hip-Hop/Rap, ID 1726255718)",
+      "Marcus King": "Marcus King (Alternative, ID 1483469623)",
+      "Tony Archive": "Tony archive (Hip-Hop/Rap, ID 1705483289)",
+      "YUN MUFASA": "YUN MUFASA (Hip-Hop/Rap, ID 1440193567)",
+      "Joje": "Joje (Hip-Hop/Rap, ID 717291183)",
+      "Kenzo B": "Kenzo B (Hip-Hop/Rap, ID 1565803452)",
+      "Anthony James": "Anthony James (R&B/Soul, ID 1636292609)",
+      "SINN6R": "SINN6R (Hip-Hop/Rap, ID 1485651030)",
+      "Yungpalo": "Yungpalo (Hip-Hop/Rap, ID 1540384252)",
+      "Sampha": "Sampha (Electronic, ID 376517823)",
+      "Moneybagg Yo": "Moneybagg Yo (Hip-Hop/Rap, ID 991187319)",
+      "Nino Paid": "Nino Paid (Rap, ID 1636385121)",
+      "FloyyMenor": "FloyyMenor (Latin Urban, ID 1676497551)",
+      "Bad Bunny": "Bad Bunny (Latin Urban, ID 1126808565)",
+      "UZI": "UZI (Hip-Hop/Rap, ID 1448922098)",
+      "Rauw Alejandro": "Rauw Alejandro (Latin Urban, ID 1107186883)",
+      "Cris MJ": "Cris MJ (Latin Urban, ID 1504191840)",
+      "Eljero Winchester": "Eljero Winchester (Hip-Hop/Rap, ID 1458814807)",
+      "Tiakola": "Tiakola (Hip-Hop/Rap, ID 1334731593)",
+      "Chuckyy": "Chuckyy (Hip-Hop/Rap, ID 1703210537)",
+      "Venna": "Venna (Jazz, ID 1508130647)",
+      "Jerry Peters": "Jerry Peters (Jazz, ID 871507)",
+      "KAESTYLE": "Kaestyle (Afrobeats, ID 1600270316)",
+      "rwrXero": "RwrXero (Hip-Hop/Rap, ID 1181271301)",
+      "KTmelodies": "ktmelodies (Dance, ID 1580631332)",
+      "Ceno": "Ceno (Hip-Hop/Rap, ID 1712515058)",
+      "Mauricesax": "Mauricesax (Jazz, ID 1617118677)",
+      "SYDY": "SYDY (Hip-Hop/Rap, ID 1499332317)",
+      "Adam Port": "Adam Port (Electronic, ID 314014291)",
+      "Symba": "Symba (Hip-Hop/Rap, ID 1484373126)",
+      "Avenoir": "Avenoir (R&B/Soul, ID 1607710313)",
+      "Jordan Adetunji": "Jordan Adetunji (Hip-Hop/Rap, ID 1182288916)",
+      "THIZZY52": "THIZZY52 (Hip-Hop/Rap, ID 1624513431)",
+      "Rockout Danny": "Rockout Danny (Hip-Hop/Rap, ID 1624206705)",
+      "Dante YN": "Dante YN (Hip-Hop/Rap, ID 1517436886)",
+      "Ruger": "Ruger (Afrobeats, ID 1548965965)",
+      "Fouza": "Fouza (Hip-Hop/Rap, ID 1601094126)",
+      "berlioz": "berlioz (Electronic, ID 1625902785)",
+      "untiljapan": "untiljapan (Hip-Hop/Rap, ID 1526726033)",
+      "Maikel": "Maikel (Hip-Hop/Rap, ID 1555541514)",
+      "Real Boston Richey": "Real Boston Richey (Hip-Hop/Rap, ID 1595496755)",
+      "Veli": "Veli (Hip-Hop/Rap, ID 1470664355)",
+      "Js.Scotty": "Js.Scotty (Hip-Hop/Rap, ID 1502582217)",
+      "Mike Dimes": "Mike Dimes (Hip-Hop/Rap, ID 1387234914)",
+      "kt": "kt (Hip-Hop/Rap, ID 1573178770)",
+      "Pashanim": "Pashanim (Hip-Hop/Rap, ID 1455932742)",
+      "Sosa La M": "Sosa La M (Hip-Hop/Rap, ID 1657343103)",
+      "Yc": "Yc (Hip-Hop/Rap, ID 1741494185)",
+      "Amo49": "Amo49 (Hip-Hop/Rap, ID 1420523371)",
+      "Lelosa": "Lelosa (Hip-Hop/Rap, ID 1635182337)",
+      "Little Brother": "Little Brother (Hip-Hop/Rap, ID 6652751)",
+      "9th Wonder": "9th Wonder (Hip-Hop/Rap, ID 29125541)",
+      "OMAH LAY": "OMAH LAY (Afrobeats, ID 1459319359)",
+      "Souly": "Souly (Hip-Hop/Rap, ID 1451179227)",
+      "Strandz": "Strandz (Hip-Hop/Rap, ID 1280999244)",
+      "Killer Mike": "Killer Mike (Hip-Hop/Rap, ID 1320637)",
+      "BILLA JOE": "BILLA JOE (Hip-Hop/Rap, ID 1230500705)",
+      "Loyle Carner": "Loyle Carner (Hip-Hop/Rap, ID 978678884)",
+      "Boondawg": "Boondawg (Hip-Hop/Rap, ID 1353759301)",
+      "BigXthaPlug": "BigXthaPlug (Hip-Hop/Rap, ID 1482508209)",
+      "YG Marley": "YG Marley (Reggae, ID 1496864889)",
+      "Ja'king the Divine": "Ja'king the Divine (Hip-Hop/Rap, ID 1529809270)",
+      "Logic": "Logic (Hip-Hop/Rap, ID 30865945)",
+      "Dreamville": "Dreamville (Hip-Hop/Rap, ID 1451631032)",
+      "Earl Sweatshirt": "Earl Sweatshirt (Hip-Hop/Rap, ID 445693504)",
+      "Ken Carson": "Ken Carson (Hip-Hop/Rap, ID 1434801023)",
+      "Fireboy DML": "Fireboy DML (Afrobeats, ID 1437009453)",
+      "Burna Boy": "Burna Boy (Afro-Fusion, ID 591899010)",
+      "Tyler, The Creator": "Tyler, The Creator (Hip-Hop/Rap, ID 420368335)",
+      "Young Thug": "Young Thug (Hip-Hop/Rap, ID 81886939)",
+      "Joey Bada$$": "Joey Bada$$ (Hip-Hop/Rap, ID 577261450)",
+      "Elias": "Elias (Hip-Hop/Rap, ID 1391810269)",
+      "Kanye West": "Kanye West (Hip-Hop/Rap, ID 2715720)",
+      "reezy": "reezy (Hip-Hop/Rap, ID 1172737396)",
+      "Swae Lee": "Swae Lee (Hip-Hop/Rap, ID 922547500)",
+      "Don Toliver": "Don Toliver (Hip-Hop/Rap, ID 1237012992)",
+      "Metro Boomin": "Metro Boomin (Hip-Hop/Rap, ID 670534462)",
+      "Kendrick Lamar": "Kendrick Lamar (Hip-Hop/Rap, ID 368183298)",
+      "Rae Sremmurd": "Rae Sremmurd (Hip-Hop/Rap, ID 829356035)",
+      "Offset": "Offset (Hip-Hop/Rap, ID 3973268)",
+      "21 Savage": "21 Savage (Hip-Hop/Rap, ID 894820464)",
+      "Drake": "Drake (Hip-Hop/Rap, ID 271256)",
+      "Lil Baby": "Lil Baby (Hip-Hop/Rap, ID 1276656483)",
+      "Destroy Lonely": "Destroy Lonely (Hip-Hop/Rap, ID 1344665482)",
+      "Playboi Carti": "Playboi Carti (Hip-Hop/Rap, ID 982372505)",
+      "Lil Uzi Vert": "Lil Uzi Vert (Hip-Hop/Rap, ID 940710524)",
+      "Future": "Future (Hip-Hop/Rap, ID 128050210)",
+      "Juice WRLD": "Juice WRLD (Hip-Hop/Rap, ID 1368733420)",
+      "Lil Yachty": "Lil Yachty (Hip-Hop/Rap, ID 1080733657)",
+      "A$AP Rocky": "A$AP Rocky (Hip-Hop/Rap, ID 481488005)",
+      "Baby Keem": "Baby Keem (Hip-Hop/Rap, ID 1413572916)",
+      "Gunna": "Gunna (Hip-Hop/Rap, ID 1236267297)",
+      "Travis Scott": "Travis Scott (Hip-Hop/Rap, ID 549236696)",
+      "Westside Gunn": "Westside Gunn (Hip-Hop/Rap, ID 829760702)"
+    }
+  },
   "tracks": [
     {
-      "trackId": 6844211065,
-      "artist": "Gi Se",
-      "title": "Ese Corte (feat. El Jordan 23, Balbi El Chamako, Standly, Ak4:20, Pablo Chill-E, Jere Klein & Julianno Sosa) [Remix Vol.2]",
-      "releaseDate": "2026-12-07",
-      "query": "Gi Se Ese Corte (feat. El Jordan 23, Balbi El Chamako, Standly, Ak4:20, Pablo Chill-E, Jere Klein & Julianno Sosa) [Remix Vol.2]"
-    },
-    {
-      "trackId": 6841358791,
-      "artist": "Lil Uzi Vert",
-      "title": "Just Wanna Rock",
-      "releaseDate": "2026-12-06",
-      "query": "Lil Uzi Vert Just Wanna Rock"
-    },
-    {
-      "trackId": 6843051892,
-      "artist": "Yeat",
-      "title": "Flawlëss (feat. Lil Uzi Vert)",
-      "releaseDate": "2026-12-05",
-      "query": "Yeat Flawlëss (feat. Lil Uzi Vert)"
-    },
-    {
-      "trackId": 6839383142,
-      "artist": "ok & Cochise",
-      "title": "MINDSET",
-      "releaseDate": "2026-12-04",
-      "query": "ok & Cochise MINDSET"
-    },
-    {
-      "trackId": 6839406539,
-      "artist": "Beyoncé",
-      "title": "Party (feat. J Cole) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Beyoncé Party (feat. J Cole) [Mixed]"
-    },
-    {
       "trackId": 6842693032,
-      "artist": "okazy & J2un",
+      "artist": "okazy",
       "title": "come on",
+      "album": "come on",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-04",
-      "query": "okazy & J2un come on"
-    },
-    {
-      "trackId": 6835630649,
-      "artist": "Victony",
-      "title": "SLICK (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Victony SLICK (Mixed)"
-    },
-    {
-      "trackId": 6842693032,
-      "artist": "okazy & J2un",
-      "title": "come on",
-      "releaseDate": "2026-12-04",
-      "query": "okazy & J2un come on"
-    },
-    {
-      "trackId": 6838899243,
-      "artist": "Odeal",
-      "title": "Blame U (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Odeal Blame U (Mixed)"
-    },
-    {
-      "trackId": 6834143709,
-      "artist": "Odeal",
-      "title": "Pretty Girls (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Odeal Pretty Girls (Mixed)"
+      "query": "okazy come on"
     },
     {
       "trackId": 6841040633,
       "artist": "GIMS",
       "title": "Ensemble",
+      "album": "Ensemble",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-04",
       "query": "GIMS Ensemble"
     },
     {
-      "trackId": 6837379197,
-      "artist": "Gabzy",
-      "title": "Do You Understand",
+      "trackId": 6841193845,
+      "artist": "Bouss",
+      "title": "Gang shit",
+      "album": "J'peux pas reculer",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-04",
-      "query": "Gabzy Do You Understand"
+      "query": "Bouss Gang shit J'peux pas reculer"
     },
     {
-      "trackId": 6837379190,
-      "artist": "Gabzy",
-      "title": "Heartbreaker",
+      "trackId": 6841193930,
+      "artist": "Bouss",
+      "title": "Tout lewé",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-04",
-      "query": "Gabzy Heartbreaker"
+      "query": "Bouss Tout lewé J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193935,
+      "artist": "Bouss",
+      "title": "Je reste pas longtemps",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-12-04",
+      "query": "Bouss Je reste pas longtemps J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193938,
+      "artist": "Bouss",
+      "title": "Je suis encore là",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-12-04",
+      "query": "Bouss Je suis encore là J'peux pas reculer"
     },
     {
       "trackId": 6837379187,
       "artist": "Gabzy",
       "title": "Streets",
+      "album": "Streets",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-04",
       "query": "Gabzy Streets"
     },
     {
-      "trackId": 6835630653,
-      "artist": "NO11 & Gabzy",
-      "title": "Coachella (Mixed)",
+      "trackId": 6837379190,
+      "artist": "Gabzy",
+      "title": "Heartbreaker",
+      "album": "Streets",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-04",
-      "query": "NO11 & Gabzy Coachella (Mixed)"
+      "query": "Gabzy Heartbreaker Streets"
     },
     {
-      "trackId": 6842027115,
-      "artist": "The Game",
-      "title": "Talk To Me Nice (feat. Meek Mill, Moneybagg Yo & Blxst)",
+      "trackId": 6837379197,
+      "artist": "Gabzy",
+      "title": "Do You Understand",
+      "album": "Streets",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-04",
-      "query": "The Game Talk To Me Nice (feat. Meek Mill, Moneybagg Yo & Blxst)"
+      "query": "Gabzy Do You Understand Streets"
     },
     {
       "trackId": 6832576553,
       "artist": "FloyyMenor",
       "title": "TÚ Y YOoO",
+      "album": "TÚ Y YOoO",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-04",
       "query": "FloyyMenor TÚ Y YOoO"
-    },
-    {
-      "trackId": 6833182490,
-      "artist": "YOVNGCHIMI & Rauw Alejandro",
-      "title": "CANDELA",
-      "releaseDate": "2026-12-04",
-      "query": "YOVNGCHIMI & Rauw Alejandro CANDELA"
     },
     {
       "trackId": 6842306297,
       "artist": "Eljero Winchester",
       "title": "Versuch",
+      "album": "Versuch",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-04",
       "query": "Eljero Winchester Versuch"
-    },
-    {
-      "trackId": 6835634200,
-      "artist": "Tiakola",
-      "title": "PSYCHOLOGIQUE (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Tiakola PSYCHOLOGIQUE (Mixed)"
-    },
-    {
-      "trackId": 6837481136,
-      "artist": "Adam Port, &ME, Keinemusik, Rampa & Sevdaliza",
-      "title": "See You Again (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Adam Port, &ME, Keinemusik, Rampa & Sevdaliza See You Again (Mixed)"
-    },
-    {
-      "trackId": 6841502963,
-      "artist": "Lojay & Ruger",
-      "title": "Badi",
-      "releaseDate": "2026-12-04",
-      "query": "Lojay & Ruger Badi"
-    },
-    {
-      "trackId": 6838779528,
-      "artist": "Paula Hartmann & Sosa La M",
-      "title": "Blick böse",
-      "releaseDate": "2026-12-04",
-      "query": "Paula Hartmann & Sosa La M Blick böse"
-    },
-    {
-      "trackId": 6835630655,
-      "artist": "Asake",
-      "title": "Sungba (feat. Burna Boy) [Remix] [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Asake Sungba (feat. Burna Boy) [Remix] [Mixed]"
-    },
-    {
-      "trackId": 6835630641,
-      "artist": "Burna Boy",
-      "title": "Update (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Burna Boy Update (Mixed)"
-    },
-    {
-      "trackId": 6842229393,
-      "artist": "Tezzus, Young Thug, RJmrLA & MOMMA",
-      "title": "DA 1",
-      "releaseDate": "2026-12-04",
-      "query": "Tezzus, Young Thug, RJmrLA & MOMMA DA 1"
-    },
-    {
-      "trackId": 6842229392,
-      "artist": "Tezzus, Young Thug & diamond*",
-      "title": "GETTING CRAZY",
-      "releaseDate": "2026-12-04",
-      "query": "Tezzus, Young Thug & diamond* GETTING CRAZY"
-    },
-    {
-      "trackId": 6841176864,
-      "artist": "iyrus & Young Thug",
-      "title": "Live Yo Dreams",
-      "releaseDate": "2026-12-04",
-      "query": "iyrus & Young Thug Live Yo Dreams"
-    },
-    {
-      "trackId": 6839406677,
-      "artist": "Kanye West",
-      "title": "I Wonder (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Kanye West I Wonder (Mixed)"
-    },
-    {
-      "trackId": 6842574950,
-      "artist": "Pz' & Don Toliver",
-      "title": "Subliminals",
-      "releaseDate": "2026-12-04",
-      "query": "Pz' & Don Toliver Subliminals"
-    },
-    {
-      "trackId": 6834143734,
-      "artist": "Don Toliver",
-      "title": "You (feat. Travis Scott) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Don Toliver You (feat. Travis Scott) [Mixed]"
-    },
-    {
-      "trackId": 6834143729,
-      "artist": "Don Toliver",
-      "title": "NEW DROP (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Don Toliver NEW DROP (Mixed)"
-    },
-    {
-      "trackId": 6834143708,
-      "artist": "Don Toliver",
-      "title": "No Pole (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Don Toliver No Pole (Mixed)"
-    },
-    {
-      "trackId": 6834143704,
-      "artist": "Loe Shimmy & Don Toliver",
-      "title": "3am (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Loe Shimmy & Don Toliver 3am (Mixed)"
-    },
-    {
-      "trackId": 6834143701,
-      "artist": "Don Toliver",
-      "title": "Bus Stop (feat. Brent Faiyaz) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Don Toliver Bus Stop (feat. Brent Faiyaz) [Mixed]"
-    },
-    {
-      "trackId": 6838899237,
-      "artist": "Jhené Aiko",
-      "title": "So Good (feat. Kendrick Lamar) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Jhené Aiko So Good (feat. Kendrick Lamar) [Mixed]"
-    },
-    {
-      "trackId": 6834143699,
-      "artist": "Kendrick Lamar & Snoop Dogg",
-      "title": "Beautiful (feat. Pharrell Williams & Uncle Charlie Wilson) / luther (Lai on Da Track Edit) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Kendrick Lamar & Snoop Dogg Beautiful (feat. Pharrell Williams & Uncle Charlie Wilson) / luther (Lai on Da Track Edit) [Mixed]"
-    },
-    {
-      "trackId": 6838899230,
-      "artist": "Summer Walker, USHER & 21 Savage",
-      "title": "Good Good (Mixed)",
-      "releaseDate": "2026-12-04",
-      "query": "Summer Walker, USHER & 21 Savage Good Good (Mixed)"
-    },
-    {
-      "trackId": 6839406543,
-      "artist": "Drake",
-      "title": "Crew Love (feat. The Weeknd) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Drake Crew Love (feat. The Weeknd) [Mixed]"
-    },
-    {
-      "trackId": 6834143710,
-      "artist": "Drake & Debra Laws",
-      "title": "Janice STFU / Very Special (Disko Dave Edit) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Drake & Debra Laws Janice STFU / Very Special (Disko Dave Edit) [Mixed]"
-    },
-    {
-      "trackId": 6834143703,
-      "artist": "Yebba & Drake",
-      "title": "Yebba’s Heartbreak (King Corona Remix) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Yebba & Drake Yebba’s Heartbreak (King Corona Remix) [Mixed]"
-    },
-    {
-      "trackId": 6842643452,
-      "artist": "Lil Baby & Victor Victor Presents",
-      "title": "Grind Time (feat. Rylo Rodriguez)",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Baby & Victor Victor Presents Grind Time (feat. Rylo Rodriguez)"
-    },
-    {
-      "trackId": 6842640881,
-      "artist": "Lil Baby",
-      "title": "Mrs. Trendsetter",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Baby Mrs. Trendsetter"
-    },
-    {
-      "trackId": 6842027339,
-      "artist": "Lil Baby",
-      "title": "Insecurities",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Baby Insecurities"
-    },
-    {
-      "trackId": 6842027131,
-      "artist": "Lil Baby",
-      "title": "Heyy",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Baby Heyy"
-    },
-    {
-      "trackId": 6839383684,
-      "artist": "Lil Baby & Chris Brown",
-      "title": "From The Back (Remix)",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Baby & Chris Brown From The Back (Remix)"
-    },
-    {
-      "trackId": 6842643641,
-      "artist": "Lil Yachty & Victor Victor Presents",
-      "title": "How Bad (feat. Camo!)",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Yachty & Victor Victor Presents How Bad (feat. Camo!)"
-    },
-    {
-      "trackId": 6842027118,
-      "artist": "Lil Yachty",
-      "title": "Slide",
-      "releaseDate": "2026-12-04",
-      "query": "Lil Yachty Slide"
-    },
-    {
-      "trackId": 6835552325,
-      "artist": "The Martinez Brothers & Baby Keem",
-      "title": "Midnight Drill",
-      "releaseDate": "2026-12-04",
-      "query": "The Martinez Brothers & Baby Keem Midnight Drill"
-    },
-    {
-      "trackId": 6842027138,
-      "artist": "Big Sean & Gunna",
-      "title": "It Is What It Is",
-      "releaseDate": "2026-12-04",
-      "query": "Big Sean & Gunna It Is What It Is"
-    },
-    {
-      "trackId": 6838899229,
-      "artist": "Gunna",
-      "title": "forever be mine (feat. Wizkid) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Gunna forever be mine (feat. Wizkid) [Mixed]"
-    },
-    {
-      "trackId": 6834143734,
-      "artist": "Don Toliver",
-      "title": "You (feat. Travis Scott) [Mixed]",
-      "releaseDate": "2026-12-04",
-      "query": "Don Toliver You (feat. Travis Scott) [Mixed]"
-    },
-    {
-      "trackId": 6829968107,
-      "artist": "2 Chainz",
-      "title": "Strong (feat. Macy Gray & Westside Gunn)",
-      "releaseDate": "2026-12-04",
-      "query": "2 Chainz Strong (feat. Macy Gray & Westside Gunn)"
-    },
-    {
-      "trackId": 6832654949,
-      "artist": "Bantu Nation, Nu51, G-Mac, Des, Jazeek, Luciano, reezy & THIZZY52",
-      "title": "BLACK",
-      "releaseDate": "2026-12-03",
-      "query": "Bantu Nation, Nu51, G-Mac, Des, Jazeek, Luciano, reezy & THIZZY52 BLACK"
     },
     {
       "trackId": 6834550704,
       "artist": "Dante YN",
       "title": "Late Night",
+      "album": "Late Night",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
       "query": "Dante YN Late Night"
     },
@@ -390,386 +250,712 @@
       "trackId": 6841053326,
       "artist": "kt",
       "title": "ohoh",
+      "album": "ohoh",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
       "query": "kt ohoh"
     },
     {
-      "trackId": 6822765259,
-      "artist": "Shindy & BILLA JOE",
-      "title": "Work Für Mich",
-      "releaseDate": "2026-12-03",
-      "query": "Shindy & BILLA JOE Work Für Mich"
-    },
-    {
-      "trackId": 6822765268,
-      "artist": "Shindy, Boondawg & CAZ",
-      "title": "On&On",
-      "releaseDate": "2026-12-03",
-      "query": "Shindy, Boondawg & CAZ On&On"
-    },
-    {
-      "trackId": 6843111509,
-      "artist": "Lil Baby, Young Thug & Rylo Rodriguez",
-      "title": "All My Partnas (feat. Future)",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby, Young Thug & Rylo Rodriguez All My Partnas (feat. Future)"
-    },
-    {
-      "trackId": 6832654949,
-      "artist": "Bantu Nation, Nu51, G-Mac, Des, Jazeek, Luciano, reezy & THIZZY52",
-      "title": "BLACK",
-      "releaseDate": "2026-12-03",
-      "query": "Bantu Nation, Nu51, G-Mac, Des, Jazeek, Luciano, reezy & THIZZY52 BLACK"
-    },
-    {
-      "trackId": 6822765255,
-      "artist": "Shindy & reezy",
-      "title": "Throw That Thang",
-      "releaseDate": "2026-12-03",
-      "query": "Shindy & reezy Throw That Thang"
-    },
-    {
-      "trackId": 6843385728,
-      "artist": "Don Toliver & Malcolm Todd",
-      "title": "Leave This Moment",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver & Malcolm Todd Leave This Moment"
-    },
-    {
-      "trackId": 6843112304,
-      "artist": "Don Toliver & SZA",
-      "title": "MSG",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver & SZA MSG"
-    },
-    {
-      "trackId": 6843112297,
-      "artist": "Don Toliver & SAILORR",
-      "title": "SURREAL",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver & SAILORR SURREAL"
-    },
-    {
-      "trackId": 6842749077,
-      "artist": "Don Toliver",
-      "title": "Leave This Moment (feat. Malcolm Todd)",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver Leave This Moment (feat. Malcolm Todd)"
-    },
-    {
-      "trackId": 6842748864,
-      "artist": "Don Toliver",
-      "title": "War Hero",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver War Hero"
-    },
-    {
-      "trackId": 6842748861,
-      "artist": "Don Toliver",
-      "title": "Company Pt. 4 (feat. USHER)",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver Company Pt. 4 (feat. USHER)"
-    },
-    {
-      "trackId": 6842748860,
-      "artist": "Don Toliver",
-      "title": "SURREAL (feat. SAILORR)",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver SURREAL (feat. SAILORR)"
-    },
-    {
-      "trackId": 6842748859,
-      "artist": "Don Toliver",
-      "title": "2 MUCH $ (feat. THE-DREAM)",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver 2 MUCH $ (feat. THE-DREAM)"
-    },
-    {
-      "trackId": 6842748854,
-      "artist": "Don Toliver",
-      "title": "Headache",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver Headache"
-    },
-    {
-      "trackId": 6842748848,
-      "artist": "Don Toliver",
-      "title": "DONCHELLA",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver DONCHELLA"
-    },
-    {
-      "trackId": 6842748844,
-      "artist": "Don Toliver",
-      "title": "$100,000,000",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver $100,000,000"
-    },
-    {
-      "trackId": 6842748673,
+      "trackId": 6842594051,
       "artist": "Don Toliver",
       "title": "CENTERSTAGE",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Don Toliver CENTERSTAGE"
+      "query": "Don Toliver CENTERSTAGE NITROUS"
     },
     {
-      "trackId": 6842661425,
+      "trackId": 6842594052,
       "artist": "Don Toliver",
-      "title": "Let's Get Back",
+      "title": "VOGUE",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Don Toliver Let's Get Back"
+      "query": "Don Toliver VOGUE NITROUS"
     },
     {
-      "trackId": 6842661260,
+      "trackId": 6842594054,
       "artist": "Don Toliver",
-      "title": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+      "title": "$100,000,000",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Don Toliver Crème Brûlée (feat. YoungBoy Never Broke Again)"
-    },
-    {
-      "trackId": 6842661080,
-      "artist": "Don Toliver",
-      "title": "Are You In Love?",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver Are You In Love?"
-    },
-    {
-      "trackId": 6842661077,
-      "artist": "Don Toliver",
-      "title": "MSG (feat. SZA)",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver MSG (feat. SZA)"
-    },
-    {
-      "trackId": 6842660839,
-      "artist": "Don Toliver",
-      "title": "VOGUE (feat. FKA twigs & Tame Impala)",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver VOGUE (feat. FKA twigs & Tame Impala)"
-    },
-    {
-      "trackId": 6842650715,
-      "artist": "Don Toliver & USHER",
-      "title": "Company Pt. 4",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver & USHER Company Pt. 4"
-    },
-    {
-      "trackId": 6842650587,
-      "artist": "Don Toliver & THE-DREAM",
-      "title": "2 MUCH $",
-      "releaseDate": "2026-12-03",
-      "query": "Don Toliver & THE-DREAM 2 MUCH $"
+      "query": "Don Toliver $100,000,000 NITROUS"
     },
     {
       "trackId": 6842594056,
       "artist": "Don Toliver",
-      "title": "NEW LIFE (feat. Ye)",
+      "title": "NEW LIFE",
+      "album": "NITROUS",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-03",
-      "query": "Don Toliver NEW LIFE (feat. Ye)"
+      "query": "Don Toliver NEW LIFE NITROUS"
     },
     {
-      "trackId": 6840004296,
-      "artist": "SVM!R & Offset",
-      "title": "ATLANTA",
+      "trackId": 6842594061,
+      "artist": "Don Toliver",
+      "title": "MSG",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "SVM!R & Offset ATLANTA"
+      "query": "Don Toliver MSG NITROUS"
     },
     {
-      "trackId": 6843111793,
-      "artist": "Lil Baby",
-      "title": "Never Catch You",
+      "trackId": 6842594062,
+      "artist": "Don Toliver",
+      "title": "Are You In Love?",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Never Catch You"
+      "query": "Don Toliver Are You In Love? NITROUS"
     },
     {
-      "trackId": 6843111792,
-      "artist": "Lil Baby",
-      "title": "Most Highest",
+      "trackId": 6842594063,
+      "artist": "Don Toliver",
+      "title": "DONCHELLA",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Most Highest"
+      "query": "Don Toliver DONCHELLA NITROUS"
     },
     {
-      "trackId": 6843111791,
-      "artist": "Lil Baby, Bally Baby & Fatt Smaxk",
-      "title": "Coast 2 Coast",
+      "trackId": 6842594064,
+      "artist": "Don Toliver",
+      "title": "Headache",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby, Bally Baby & Fatt Smaxk Coast 2 Coast"
+      "query": "Don Toliver Headache NITROUS"
     },
     {
-      "trackId": 6843111790,
-      "artist": "Lil Baby & Chris Brown",
-      "title": "From The Back",
+      "trackId": 6842594065,
+      "artist": "Don Toliver",
+      "title": "Crème Brûlée",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby & Chris Brown From The Back"
+      "query": "Don Toliver Crème Brûlée NITROUS"
     },
     {
-      "trackId": 6843111789,
-      "artist": "Lil Baby",
-      "title": "Keep Goin",
+      "trackId": 6842594070,
+      "artist": "Don Toliver",
+      "title": "2 MUCH $",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Keep Goin"
+      "query": "Don Toliver 2 MUCH $ NITROUS"
     },
     {
-      "trackId": 6843111788,
-      "artist": "Lil Baby",
-      "title": "Rareform",
+      "trackId": 6842594072,
+      "artist": "Don Toliver",
+      "title": "SURREAL",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Rareform"
+      "query": "Don Toliver SURREAL NITROUS"
     },
     {
-      "trackId": 6843111787,
-      "artist": "Lil Baby",
-      "title": "Televised",
+      "trackId": 6842594073,
+      "artist": "Don Toliver",
+      "title": "Company Pt. 4",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Televised"
+      "query": "Don Toliver Company Pt. 4 NITROUS"
     },
     {
-      "trackId": 6843111786,
-      "artist": "Lil Baby",
-      "title": "Like A Brat",
+      "trackId": 6842594074,
+      "artist": "Don Toliver",
+      "title": "Let's Get Back",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Like A Brat"
+      "query": "Don Toliver Let's Get Back NITROUS"
     },
     {
-      "trackId": 6843111785,
-      "artist": "Lil Baby & Rylo Rodriguez",
-      "title": "In Your Head",
+      "trackId": 6842594075,
+      "artist": "Don Toliver",
+      "title": "War Hero",
+      "album": "NITROUS",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby & Rylo Rodriguez In Your Head"
+      "query": "Don Toliver War Hero NITROUS"
     },
     {
-      "trackId": 6843111784,
-      "artist": "Lil Baby",
-      "title": "All Us",
+      "trackId": 6842594076,
+      "artist": "Don Toliver",
+      "title": "Leave This Moment",
+      "album": "NITROUS",
+      "explicitness": "notExplicit",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby All Us"
-    },
-    {
-      "trackId": 6843111783,
-      "artist": "Lil Baby",
-      "title": "Your Fault",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Your Fault"
-    },
-    {
-      "trackId": 6843111782,
-      "artist": "Lil Baby",
-      "title": "Dead Fresh",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Dead Fresh"
-    },
-    {
-      "trackId": 6843111781,
-      "artist": "Lil Baby",
-      "title": "Life Of the Party (L.O.T.P)",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Life Of the Party (L.O.T.P)"
-    },
-    {
-      "trackId": 6843111780,
-      "artist": "Lil Baby",
-      "title": "My Side",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby My Side"
-    },
-    {
-      "trackId": 6843111509,
-      "artist": "Lil Baby, Young Thug & Rylo Rodriguez",
-      "title": "All My Partnas (feat. Future)",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby, Young Thug & Rylo Rodriguez All My Partnas (feat. Future)"
-    },
-    {
-      "trackId": 6843111506,
-      "artist": "Lil Baby",
-      "title": "Ain’t Goin",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Ain’t Goin"
-    },
-    {
-      "trackId": 6843111505,
-      "artist": "Lil Baby",
-      "title": "Be The One",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Be The One"
-    },
-    {
-      "trackId": 6843111503,
-      "artist": "Lil Baby",
-      "title": "Burnt Shit",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Burnt Shit"
-    },
-    {
-      "trackId": 6843111502,
-      "artist": "Lil Baby",
-      "title": "Mr. Do Something",
-      "releaseDate": "2026-12-03",
-      "query": "Lil Baby Mr. Do Something"
+      "query": "Don Toliver Leave This Moment NITROUS"
     },
     {
       "trackId": 6843111501,
       "artist": "Lil Baby",
       "title": "Top Uh It",
+      "album": "FRESH",
+      "explicitness": "cleaned",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby Top Uh It"
+      "query": "Lil Baby Top Uh It FRESH"
+    },
+    {
+      "trackId": 6843111502,
+      "artist": "Lil Baby",
+      "title": "Mr. Do Something",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Mr. Do Something FRESH"
+    },
+    {
+      "trackId": 6843111503,
+      "artist": "Lil Baby",
+      "title": "Burnt Shit",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Burnt Shit FRESH"
+    },
+    {
+      "trackId": 6843111505,
+      "artist": "Lil Baby",
+      "title": "Be The One",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Be The One FRESH"
+    },
+    {
+      "trackId": 6843111506,
+      "artist": "Lil Baby",
+      "title": "Ain’t Goin",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Ain’t Goin FRESH"
+    },
+    {
+      "trackId": 6843111507,
+      "artist": "Lil Baby",
+      "title": "From The Back",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby From The Back FRESH"
     },
     {
       "trackId": 6843111509,
-      "artist": "Lil Baby, Young Thug & Rylo Rodriguez",
-      "title": "All My Partnas (feat. Future)",
+      "artist": "Lil Baby",
+      "title": "All My Partnas",
+      "album": "FRESH",
+      "explicitness": "cleaned",
       "releaseDate": "2026-12-03",
-      "query": "Lil Baby, Young Thug & Rylo Rodriguez All My Partnas (feat. Future)"
+      "query": "Lil Baby All My Partnas FRESH"
     },
     {
-      "trackId": 6841202414,
-      "artist": "Monroe Flow",
-      "title": "Shame (feat. Larry June & Jay Worthy)",
-      "releaseDate": "2026-12-02",
-      "query": "Monroe Flow Shame (feat. Larry June & Jay Worthy)"
+      "trackId": 6843111780,
+      "artist": "Lil Baby",
+      "title": "My Side",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby My Side FRESH"
+    },
+    {
+      "trackId": 6843111781,
+      "artist": "Lil Baby",
+      "title": "Life Of the Party (L.O.T.P)",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Life Of the Party (L.O.T.P) FRESH"
+    },
+    {
+      "trackId": 6843111782,
+      "artist": "Lil Baby",
+      "title": "Dead Fresh",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Dead Fresh FRESH"
+    },
+    {
+      "trackId": 6843111783,
+      "artist": "Lil Baby",
+      "title": "Your Fault",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Your Fault FRESH"
+    },
+    {
+      "trackId": 6843111784,
+      "artist": "Lil Baby",
+      "title": "All Us",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby All Us FRESH"
+    },
+    {
+      "trackId": 6843111785,
+      "artist": "Lil Baby",
+      "title": "In Your Head",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby In Your Head FRESH"
+    },
+    {
+      "trackId": 6843111786,
+      "artist": "Lil Baby",
+      "title": "Like A Brat",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Like A Brat FRESH"
+    },
+    {
+      "trackId": 6843111787,
+      "artist": "Lil Baby",
+      "title": "Televised",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Televised FRESH"
+    },
+    {
+      "trackId": 6843111788,
+      "artist": "Lil Baby",
+      "title": "Rareform",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Rareform FRESH"
+    },
+    {
+      "trackId": 6843111789,
+      "artist": "Lil Baby",
+      "title": "Keep Goin",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Keep Goin FRESH"
+    },
+    {
+      "trackId": 6843111791,
+      "artist": "Lil Baby",
+      "title": "Coast 2 Coast",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Coast 2 Coast FRESH"
+    },
+    {
+      "trackId": 6843111792,
+      "artist": "Lil Baby",
+      "title": "Most Highest",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Most Highest FRESH"
+    },
+    {
+      "trackId": 6843111793,
+      "artist": "Lil Baby",
+      "title": "Never Catch You",
+      "album": "FRESH",
+      "explicitness": "cleaned",
+      "releaseDate": "2026-12-03",
+      "query": "Lil Baby Never Catch You FRESH"
     },
     {
       "trackId": 6842065047,
       "artist": "Nino Paid",
       "title": "Musty",
+      "album": "Musty",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-02",
       "query": "Nino Paid Musty"
     },
     {
-      "trackId": 6841174076,
-      "artist": "J Balvin & Bad Bunny",
-      "title": "QUE PRETENDES",
-      "releaseDate": "2026-12-02",
-      "query": "J Balvin & Bad Bunny QUE PRETENDES"
-    },
-    {
-      "trackId": 6839757319,
-      "artist": "Oodaredevil",
-      "title": "MI AMOR (feat. Cochise)",
-      "releaseDate": "2026-12-01",
-      "query": "Oodaredevil MI AMOR (feat. Cochise)"
-    },
-    {
       "trackId": 6839597588,
-      "artist": "RwrXero",
+      "artist": "rwrXero",
       "title": "Gusto",
+      "album": "Gusto",
+      "explicitness": "explicit",
       "releaseDate": "2026-12-01",
-      "query": "RwrXero Gusto"
+      "query": "rwrXero Gusto"
     },
     {
-      "trackId": 6841660342,
-      "artist": "BabyDaiz & Ruger",
-      "title": "I know",
-      "releaseDate": "2026-12-01",
-      "query": "BabyDaiz & Ruger I know"
+      "trackId": 6842594067,
+      "artist": "Don Toliver",
+      "title": "Party With The Boys",
+      "album": "NITROUS",
+      "explicitness": "explicit",
+      "releaseDate": "2026-10-29",
+      "query": "Don Toliver Party With The Boys NITROUS"
     },
     {
-      "trackId": 6840849273,
-      "artist": "BabyTron & Nino Paid",
-      "title": "WTW?",
-      "releaseDate": "2026-11-29",
-      "query": "BabyTron & Nino Paid WTW?"
+      "trackId": 6841193533,
+      "artist": "Bouss",
+      "title": "J'peux pas reculer",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193536,
+      "artist": "Bouss",
+      "title": "Maniac",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Maniac J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193537,
+      "artist": "Bouss",
+      "title": "Tout est bon",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Tout est bon J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193540,
+      "artist": "Bouss",
+      "title": "Ma cause",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Ma cause J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193543,
+      "artist": "Bouss",
+      "title": "Piranha",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Piranha J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193549,
+      "artist": "Bouss",
+      "title": "Pas prêts",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Pas prêts J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193821,
+      "artist": "Bouss",
+      "title": "Psychologues",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Psychologues J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193829,
+      "artist": "Bouss",
+      "title": "Naomi Campbell",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Naomi Campbell J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193849,
+      "artist": "Bouss",
+      "title": "Hypnotisé",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Hypnotisé J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193911,
+      "artist": "Bouss",
+      "title": "Ma zone",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Ma zone J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193914,
+      "artist": "Bouss",
+      "title": "Mosseba",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Mosseba J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193915,
+      "artist": "Bouss",
+      "title": "Tout déballé",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Tout déballé J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193917,
+      "artist": "Bouss",
+      "title": "Plus de nouvelles",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Plus de nouvelles J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193919,
+      "artist": "Bouss",
+      "title": "Rien de nouveau",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Rien de nouveau J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193923,
+      "artist": "Bouss",
+      "title": "Pire qu'avant",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Pire qu'avant J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193926,
+      "artist": "Bouss",
+      "title": "Spécial",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-16",
+      "query": "Bouss Spécial J'peux pas reculer"
+    },
+    {
+      "trackId": 6841194242,
+      "artist": "Bouss",
+      "title": "Différent",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-14",
+      "query": "Bouss Différent J'peux pas reculer"
+    },
+    {
+      "trackId": 6841194247,
+      "artist": "Bouss",
+      "title": "Merci",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-10-04",
+      "query": "Bouss Merci J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193535,
+      "artist": "Bouss",
+      "title": "Pas de rôle",
+      "album": "J'peux pas reculer",
+      "explicitness": "notExplicit",
+      "releaseDate": "2026-09-18",
+      "query": "Bouss Pas de rôle J'peux pas reculer"
+    },
+    {
+      "trackId": 6841193545,
+      "artist": "Bouss",
+      "title": "Nowhere 2",
+      "album": "J'peux pas reculer",
+      "explicitness": "explicit",
+      "releaseDate": "2026-01-30",
+      "query": "Bouss Nowhere 2 J'peux pas reculer"
+    },
+    {
+      "trackId": 6838929004,
+      "artist": "Standly",
+      "title": "Buena Vida",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Buena Vida Flayte en París"
+    },
+    {
+      "trackId": 6838929005,
+      "artist": "Standly",
+      "title": "Trapstar",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Trapstar Flayte en París"
+    },
+    {
+      "trackId": 6838929006,
+      "artist": "Standly",
+      "title": "Block",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Block Flayte en París"
+    },
+    {
+      "trackId": 6838929007,
+      "artist": "Standly",
+      "title": "A los 13",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly A los 13 Flayte en París"
+    },
+    {
+      "trackId": 6838929008,
+      "artist": "Standly",
+      "title": "Temperatura",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Temperatura Flayte en París"
+    },
+    {
+      "trackId": 6838929009,
+      "artist": "Standly",
+      "title": "La Reserva",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly La Reserva Flayte en París"
+    },
+    {
+      "trackId": 6838929010,
+      "artist": "Standly",
+      "title": "Peine",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Peine Flayte en París"
+    },
+    {
+      "trackId": 6838929011,
+      "artist": "Standly",
+      "title": "Mágico",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Mágico Flayte en París"
+    },
+    {
+      "trackId": 6838929012,
+      "artist": "Standly",
+      "title": "Lujo",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Lujo Flayte en París"
+    },
+    {
+      "trackId": 6838929013,
+      "artist": "Standly",
+      "title": "Ulala",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Ulala Flayte en París"
+    },
+    {
+      "trackId": 6838929014,
+      "artist": "Standly",
+      "title": "Pensándote",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Pensándote Flayte en París"
+    },
+    {
+      "trackId": 6838929015,
+      "artist": "Standly",
+      "title": "Monumento",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Monumento Flayte en París"
+    },
+    {
+      "trackId": 6838929016,
+      "artist": "Standly",
+      "title": "Tu Flaite",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Tu Flaite Flayte en París"
+    },
+    {
+      "trackId": 6838929017,
+      "artist": "Standly",
+      "title": "Mia por Siempre",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Mia por Siempre Flayte en París"
+    },
+    {
+      "trackId": 6838929018,
+      "artist": "Standly",
+      "title": "Hellcat",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Hellcat Flayte en París"
+    },
+    {
+      "trackId": 6838929019,
+      "artist": "Standly",
+      "title": "De la Calle",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly De la Calle Flayte en París"
+    },
+    {
+      "trackId": 6838929020,
+      "artist": "Standly",
+      "title": "Hace Calor",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Hace Calor Flayte en París"
+    },
+    {
+      "trackId": 6838929021,
+      "artist": "Standly",
+      "title": "Magazine",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Magazine Flayte en París"
+    },
+    {
+      "trackId": 6838929022,
+      "artist": "Standly",
+      "title": "Tentándome",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Tentándome Flayte en París"
+    },
+    {
+      "trackId": 6838929023,
+      "artist": "Standly",
+      "title": "Mi Trono",
+      "album": "Flayte en París",
+      "explicitness": "explicit",
+      "releaseDate": "",
+      "query": "Standly Mi Trono Flayte en París"
     }
   ]
 }
