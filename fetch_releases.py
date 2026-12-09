@@ -124,16 +124,35 @@ def lookup_artist_name(artist_id: int, stats: dict):
     return None
 
 
+
 def resolve_artist_id(name: str, cache: dict, stats: dict, debug: dict):
     cached_id = cache.get(name)
+    cached_id_int = None
 
-    # Never trust a cached ID blindly. Verify that it still points to this name.
     if cached_id:
-        actual_name = lookup_artist_name(int(cached_id), stats)
-        if actual_name and normalized(actual_name) == normalized(name):
-            debug[name] = f"{actual_name} (ID {cached_id}, Cache geprüft)"
-            return int(cached_id)
-        cache.pop(name, None)
+        try:
+            cached_id_int = int(cached_id)
+            actual_name = lookup_artist_name(cached_id_int, stats)
+
+            if actual_name and normalized(actual_name) == normalized(name):
+                debug[name] = (
+                    f"{actual_name} (ID {cached_id_int}, Cache bestätigt)"
+                )
+                return cached_id_int
+
+            if actual_name:
+                debug[name] = (
+                    f"Cache-ID {cached_id_int} stimmt nicht mit "
+                    f"'{actual_name}' überein; wird überprüft"
+                )
+            else:
+                debug[name] = (
+                    f"Cache-ID {cached_id_int} nicht bestätigt; "
+                    "wird nur bei passendem Suchtreffer verwendet"
+                )
+
+        except (TypeError, ValueError):
+            cached_id_int = None
 
     data = api_call(
         "search",
@@ -145,6 +164,7 @@ def resolve_artist_id(name: str, cache: dict, stats: dict, debug: dict):
         },
         stats,
     )
+
     if not data:
         debug[name] = "FEHLER: Künstler-Suche fehlgeschlagen"
         return None
@@ -155,23 +175,36 @@ def resolve_artist_id(name: str, cache: dict, stats: dict, debug: dict):
         and normalized(item.get("artistName", "")) == normalized(name)
     ]
 
-    # No fuzzy fallback: a wrong artist is worse than a missed artist.
-    if not exact:
-        debug[name] = "NICHT ZUGEORDNET: kein exakter Künstlername"
+    unique = {
+        int(item["artistId"]): item
+        for item in exact if item.get("artistId")
+    }
+
+    # Vorhandene ID bevorzugen, wenn Apple sie als
+    # exakten Künstler-Treffer zurückliefert.
+    if cached_id_int and cached_id_int in unique:
+        debug[name] = (
+            f"{name} (ID {cached_id_int}, vorhandener Cache bestätigt)"
+        )
+        return cached_id_int
+
+    if len(unique) == 1:
+        artist_id, chosen = next(iter(unique.items()))
+        cache[name] = artist_id
+        debug[name] = (
+            f"{chosen.get('artistName')} (ID {artist_id}, neu zugeordnet)"
+        )
+        return artist_id
+
+    if len(unique) > 1:
+        debug[name] = (
+            f"MEHRDEUTIG: {len(unique)} exakte Treffer; "
+            "keine automatische Auswahl"
+        )
         return None
 
-    # If Apple's catalogue returns duplicate exact artist names, flag it
-    # rather than silently selecting a potentially unrelated artist.
-    unique = {int(item["artistId"]): item for item in exact if item.get("artistId")}
-    if len(unique) != 1:
-        debug[name] = f"MEHRDEUTIG: {len(unique)} exakte Apple-Künstler-Treffer"
-        return None
-
-    artist_id = next(iter(unique))
-    actual_name = unique[artist_id].get("artistName", name)
-    cache[name] = artist_id
-    debug[name] = f"{actual_name} (ID {artist_id}, neu zugeordnet)"
-    return artist_id
+    debug[name] = "NICHT ZUGEORDNET: kein exakter Künstlername"
+    return None
 
 
 def parse_release_date(value):
